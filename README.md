@@ -1,2 +1,17 @@
-# BlackJack
-A simple Blackjack Card Game built using HTML, CSS, JavaScript. This project simulates the classic casino game where the player competes against the dealer, aiming to reach a hand value of 21 without exceeding it. It includes core features such as card dealing, score calculation, user decisions (hit/stand), and basic game logic.
+# Blackjack Game
+
+A simple, browser-based Blackjack game where you try to get as close to 21 as possible without going over. Play against the dealer, hit or stand, and see who wins!
+
+## Screenshot
+![Blackjack Screenshot](./screenshot.png)
+
+## Features
+- Classic Blackjack rules
+- Dealer reveals second card after you stand
+- Automatic win/lose detection
+- Clean, responsive UI
+
+## Project Structure
+- `index.html` — App layout
+- `styles.css` — Styling
+- `script.js` — Game logic
